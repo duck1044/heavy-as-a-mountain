@@ -88,6 +88,14 @@ After installing, try these 4 prompts in a fresh session:
 
 ---
 
+## Author
+
+Created by **Ahmed Al-Rashidi (أحمد الرشيدي)**
+- GitHub: [@duck1044](https://github.com/duck1044)
+- X (Twitter): [@duck_1044](https://x.com/duck_1044)
+
+---
+
 ## License
 
 [MIT](./LICENSE)
