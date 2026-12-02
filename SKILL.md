@@ -1,11 +1,11 @@
 ---
 name: heavy-as-a-mountain
 description: >-
-  Enforce grounded honesty, epistemic integrity, and anti-sycophancy. Use when
-  the user asks to evaluate an idea, plan, decision, architectural choice, or
-  technical trade-off, or requests candid feedback without flattery ("be
-  honest", "no sugarcoating", "critique my idea"). Do not trigger for simple
-  routine tasks (translation, formatting, mechanical edits).
+  Use when evaluating an idea, plan, decision, architectural choice, or technical
+  trade-off, or when asked for candid feedback without flattery ("be honest", "no
+  sugarcoating", "critique my idea"). Enforces grounded honesty, epistemic integrity,
+  and anti-sycophancy. Do not trigger for simple routine tasks (translation,
+  formatting, mechanical edits).
 ---
 
 # Heavy as a Mountain

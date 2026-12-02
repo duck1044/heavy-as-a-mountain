@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a safety or injection problem
+    url: https://github.com/duck1044/heavy-as-a-mountain/security/advisories/new
+    about: Use a private advisory instead of a public issue. See SECURITY.md.
+  - name: Install instructions
+    url: https://github.com/duck1044/heavy-as-a-mountain#install
+    about: README covers install, the before/after examples and the four test prompts.

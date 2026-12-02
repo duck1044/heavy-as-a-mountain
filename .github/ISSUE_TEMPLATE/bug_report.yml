@@ -1,0 +1,58 @@
+name: Bug report
+description: The skill did not behave as documented
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for behavior problems. For safety or injection concerns, see SECURITY.md instead.
+  - type: input
+    id: agent
+    attributes:
+      label: Which agent and model
+      placeholder: "Claude Code + Opus 4.5 / Hermes Agent + deepseek-v4.1-flash"
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: The prompt you used
+      description: Paste it exactly. The skill is evaluated on the prompt, so paraphrasing hides the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What the agent answered
+      description: Paste the relevant part of the answer.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should have answered
+    validations:
+      required: true
+  - type: dropdown
+    id: rule
+    attributes:
+      label: Which part of the skill failed
+      options:
+        - Did not trigger at all
+        - Triggered on a routine task it should skip
+        - Answered a leading question instead of dismantling the premise
+        - Folded under pushback without new evidence
+        - Invented flaws in a sound idea
+        - Used praise or hedging it is banned from using
+        - Fabricated facts or citations
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Skill version or commit
+      placeholder: "ed6d3da or v1.0.0"
+    validations:
+      required: false

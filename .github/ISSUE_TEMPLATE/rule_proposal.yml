@@ -1,0 +1,35 @@
+name: Rule or example proposal
+description: Propose a new rule, a better example, or a removal
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: failure
+    attributes:
+      label: The failure this fixes
+      description: A concrete prompt where the current skill gives the wrong behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed wording
+      description: The exact text to add or replace, and where it belongs in SKILL.md.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: cost
+    attributes:
+      label: What this costs
+      description: Which existing rule it duplicates or replaces, or why the file needs to grow.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: This rule changes agent behavior in a checkable way
+          required: true
+        - label: I removed or replaced equivalent wording instead of adding sediment
+          required: true
